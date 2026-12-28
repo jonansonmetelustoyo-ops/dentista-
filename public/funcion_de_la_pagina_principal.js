@@ -123,7 +123,7 @@ const destis_comfig =({
  nombre_tratamiento_2:"nome",
  nombre_tratamiento_3:"nome",
 
- mini_descripcion_del_tratamirnto_1:"trtamento não posto",
+ mini_descripcion_del_tratamirnto_1:"bodbvoeqbvlejqelbgqle",
  mini_descripcion_del_tratamirnto_2:"bodbvoeqbvlejqelbgqle",
  mini_descripcion_del_tratamirnto_3:"bodbvoeqbvlejqelbgqle",
 
