@@ -784,6 +784,8 @@ body{
     height:200px;
     width:96%;
     border-radius:80px;
+    text-align: center;
+    justify-content: center;
     
  }
 
@@ -794,7 +796,7 @@ body{
  }
 
  #titulo_de_la_carta_de_la_ubicacion{
-  margin-left:39%;
+  margin-left:0%;
  }
 
  #boton_localizacion_inferior{
@@ -803,7 +805,7 @@ body{
  }
 
  #direccion_texto{
-    font-size:29px;
+    font-size:27px;
     margin-left:7%;
  }
 
