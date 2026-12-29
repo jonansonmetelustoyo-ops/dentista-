@@ -209,6 +209,8 @@ body{
     
 }
 .perfil{
+    margin-right:4%;
+    flex-shrink: 0;
     margin-left:3%;
     margin-top:3%;
     height:80px;
@@ -249,7 +251,8 @@ body{
 }
 
 #descripcion_detallada{
-    
+    margin-bottom:10%;
+    margin-left:2%;
     font-size:20px;
 }
 /*#######################################################################*/
@@ -350,6 +353,10 @@ body{
 
 .tarjeta_de_trata_miento{
      display:flex;
+     text-align: center;
+     justify-content: center;
+
+
     margin-left:30px;
     height:300px;
     width:400px;
@@ -357,15 +364,18 @@ body{
     background-color: rgb(239, 239, 239);
     border-radius:80px;/*10px*/
     margin-top:70px;
+    
 }
 .nombre_del_tratamiento{
-    margin-left:100%;
+     margin-left:40%; 
     text-align: justify;
 }
 
 .texto{
-    margin-left:70%;
-    text-align: justify;
+     margin-left:60px;
+     margin-right:60px;
+    /* text-align: center; */
+     text-align: justify; 
 }
 #despalzador_de_la_quinta_parte::-webkit-scrollbar{
     display: none;

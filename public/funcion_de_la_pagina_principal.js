@@ -61,9 +61,9 @@ const tratmiento_nombre_2   = document.getElementById("tratmiento_nombre_2");
 const tratmiento_nombre_3   = document.getElementById("tratmiento_nombre_3");
 
 
-const  texto_tratamiento_1  = document.getElementById("texto_tratamiento_1");
-const  texto_tratamiento_2  = document.getElementById("texto_tratamiento_2");
-const  texto_tratamiento_3  = document.getElementById("texto_tratamiento_3");
+
+
+
 
 
 
@@ -79,8 +79,8 @@ const direccion_texto = document.getElementById("direccion_texto");
 const contacto = document.getElementById('contacto');
 
 
-
-
+// consas necesarias que nose para que sirven 
+ const teclasActivas = new Set();
 
 
 
@@ -94,14 +94,14 @@ const destis_comfig =({
   //CONTENIDO VISIBLE / TEXTOS
  resumen:"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ut cum maiores doloribus reprehenderit odit quia impedit rem accusantium, officiis, reiciendis cupiditate natus magni. Optio esse illum exercitationem officia vero eum.",
  
- reseña1:"bodbvoeqbvlejqelbgqle",
- reseña2:"bodbvoeqbvlejqelbgqle",
- reseña3:"bodbvoeqbvlejqelbgqle",
- reseña4:"bodbvoeqbvlejqelbgqle",
- reseña5:"bodbvoeqbvlejqelbgqle",
- reseña6:"bodbvoeqbvlejqelbgqle",
- reseña7:"bodbvoeqbvlejqelbgqle",
- reseña8:"bodbvoeqbvlejqelbgqle",
+ reseña1:"resenhas resenha sresenhas resenhas resenhas resenhas ",
+ reseña2:"resenhas resenha sresenhas resenhas resenhas resenhas ",
+ reseña3:"resenhas resenha sresenhas resenhas resenhas resenhas ",
+ reseña4:"resenhas resenha sresenhas resenhas resenhas resenhas ",
+ reseña5:"resenhas resenha sresenhas resenhas resenhas resenhas ",
+ reseña6:"resenhas resenha sresenhas resenhas resenhas resenhas ",
+ reseña7:"resenhas resenha sresenhas resenhas resenhas resenhas ",
+ reseña8:"resenhas resenha sresenhas resenhas resenhas resenhas ",
 
 
 
@@ -114,7 +114,7 @@ const destis_comfig =({
  nombre_de_usuario_7:"nome...",
  nombre_de_usuario_8:"nome...",
 
- experiencia:"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ut cum maiores doloribus reprehenderit odit quia impedit rem accusantium, officiis, reiciendis cupiditate natus magni. Optio esse illum exercitationem officia vero eum.",
+ experiencia:"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ut cum maiores doloribus reprehenderit odit quia impedit rem accusantium, officiis, reiciendis cupiditate Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut reiciendis cumque ad provident pariatur quibusdam porro esse ullam animi! Optio blanditiis adipisci atque distinctio itaque. Incidunt sequi hic exercitationem. At.Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut reiciendis cumque ad provid.",
  
  horirio_de_apertura:"20:00am 20:00am 20:00am 20:00am 20:00am 20:00am 20:00am",
  horario_de_cierre:"20:00pm 20:00pm 20:00pm 20:00pm 20:00pm 20:00pm 20:00pm",
@@ -123,19 +123,19 @@ const destis_comfig =({
  nombre_tratamiento_2:"nome",
  nombre_tratamiento_3:"nome",
 
- mini_descripcion_del_tratamirnto_1:"bodbvoeqbvlejqelbgqle",
- mini_descripcion_del_tratamirnto_2:"bodbvoeqbvlejqelbgqle",
- mini_descripcion_del_tratamirnto_3:"bodbvoeqbvlejqelbgqle",
+ mini_descripcion_del_tratamirnto_1:"ainda não tem tratamentos escretos Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ut cum maiores doloribus reprehenderit odit quia impedit rem accusantium, officiis, reiciendis cupiditate natus magni.",
+ mini_descripcion_del_tratamirnto_2:"ainda não tem tratamentos escretos Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ut cum maiores doloribus reprehenderit odit quia impedit rem accusantium, officiis, reiciendis cupiditate natus magni.",
+ mini_descripcion_del_tratamirnto_3:"ainda não tem tratamentos escretos Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ut cum maiores doloribus reprehenderit odit quia impedit rem accusantium, officiis, reiciendis cupiditate natus magni.",
 
- direccion_texto:"calle/numero/ciudad/barrio/local",
+ direccion_texto:"Rua/Numero/Cidade/Bairro/Local",
  
 
+       
 
-
- //FUNCIONALIDAD ******
+ //FUNCIONALIDADES  ******
  
  botnes_para_la_localizacion_de_la_clinica :"https://www.google.com/maps/@-22.9081088,-43.188224,14z?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
-
+ musica_play:"si"
 //###############
 
 
@@ -144,11 +144,19 @@ const destis_comfig =({
 });
 
 
+
 /############################################ FIN ##########################################/
 
 
 
+const _data = ({
+                version:"vercion : 0.0.15",
+                cre:"cre : jonanson",
+                fetcha:"fecha : 29/12/2026",
+                modificable:"destis_comfig , meta_data",
+                horas_perdidas:"HORAS_PERDIDAS:  ( 24H + 1h ) ",
 
+             })
 
 
 
@@ -444,17 +452,17 @@ boton_localizacion_inferior.addEventListener("mouseleave",()=>{
 boton_localizacion_inferior.addEventListener("click",()=>{window.location.href = destis_comfig.botnes_para_la_localizacion_de_la_clinica})
 
 function musica(max,min) { // esta funcion seleciona un de dos musicas aleatoria mente 
-     
-     var seleccion_random =  Math.floor(Math.random() * (max - min + 1)) + min;
-     var musica_ruta = ["musica/tunetank-starry-chillin-349632.mp3","musica/tunetank-stay-chilled-349637.mp3"];
-     const musica_de_inicio = new Audio(musica_ruta[seleccion_random]);//     
-     musica_de_inicio.volume= 0.2;
-     musica_de_inicio.play().catch(error => {
-     console.log("El navegador bloqueó el autoplay. Esperando interacción del usuario.");
-
-       // el 0.2 es como decirle que suba asta el 20% porciento del volumen 
-     });
-
+     if(destis_comfig.musica_play === "SI" || destis_comfig.musica_play === "si" || destis_comfig.musica_play === "Si"){
+           var seleccion_random =  Math.floor(Math.random() * (max - min + 1)) + min;
+           var musica_ruta = ["musica/tunetank-starry-chillin-349632.mp3","musica/tunetank-stay-chilled-349637.mp3"];
+           const musica_de_inicio = new Audio(musica_ruta[seleccion_random]);//     
+           musica_de_inicio.volume= 0.2;
+           musica_de_inicio.play().catch(error => {
+           console.log("El navegador bloqueó el autoplay. Esperando interacción del usuario.");
+      
+             // el 0.2 es como decirle que suba asta el 20% porciento del volumen 
+           });
+      }
 }
      
     
@@ -502,3 +510,102 @@ function contenido(COMFIG) {  // TODOS LOS TEXTOS SE MODIFICAN CON ESTA FUNCION
 
 
 }contenido(destis_comfig);
+
+
+
+
+
+
+
+
+
+const com = ["j+c" , "j+v" ,"j+f","j+h",'j+a']
+console.log("comands::",com )//comando de teclado 
+  function keey() {
+    
+
+     document.addEventListener("keydown", (event) => {
+       teclasActivas.add(event.code);
+      
+
+
+       if (teclasActivas.has("KeyJ") && teclasActivas.has("KeyV")) {
+        event.preventDefault();
+        
+        console.log('comander::',_data.version)
+        
+       }
+
+       if (teclasActivas.has("KeyJ") && teclasActivas.has("KeyC")) {
+        event.preventDefault();
+        
+        console.log('comander::',_data.cre)
+        
+       }
+
+       if (teclasActivas.has("KeyJ") && teclasActivas.has("KeyF")) {
+        event.preventDefault();
+        
+        console.log('comander::',_data.fetcha)
+        
+       }
+
+       if (teclasActivas.has("KeyJ") && teclasActivas.has("KeyM")) {
+        event.preventDefault();
+        
+        console.log('comander::',_data.modificable)
+        
+       }
+
+
+       if (teclasActivas.has("KeyJ") && teclasActivas.has("KeyH")) {
+        event.preventDefault();
+        
+        console.log('comander::',_data.horas_perdidas)
+        
+       }
+
+
+       if (teclasActivas.has("KeyJ") && teclasActivas.has("KeyA")) {
+        event.preventDefault();
+        destis_comfig.musica_play = "no"
+        console.log('comander:: musica_play = ',destis_comfig.musica_play = "no")
+        
+       }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     });
+     
+
+
+     document.addEventListener("keyup", (event) => {
+       teclasActivas.delete(event.code);
+     });
+
+
+
+  }keey()
+
