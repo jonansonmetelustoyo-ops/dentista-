@@ -691,15 +691,19 @@ body{
 
 
  #notificacion{
-    width: 535px;
+    
+    width: 100%;  /* 535px */
+
+    
  }
  #carta{
     margin-top:50%;
-     margin-left: 20%;
+     margin-left: 19%;
  }
 
  #plano_supremo{
     width: 535px;
+    
  }
 
  #primera_parte{
@@ -726,10 +730,19 @@ body{
  }
 
 
-
+#tercera_parte{
+    
+    text-align: center;
+    justify-content: center;
+}
 
  #descripcion_detallada{
-    margin-left:5%;
+    
+    text-align: justify;
+     margin-left:5%; 
+     margin-right:5%;
+
+
  }
 
 
@@ -738,24 +751,27 @@ body{
  #cuarta_parte{
     border-radius:40px;
     height: 300px;
+    
+    text-align: center;
+    justify-content: center;
  }
  #tutulo_de_la_cuarta_parte{
-    margin-left:24%;
+    margin-left:0%;
  }
  #dias{
      margin-top:30px;
      font-size:15px;
-     margin-left:8%;
+     margin-left:0%;
  }
  #apertura{
     margin-top:30px;
     font-size:14px;
-    margin-left:3%;
+    margin-left:0%;
  }
  #cierre{
     margin-top:30px;
     font-size:14px;
-    margin-left:3%;
+    margin-left:0%;
  }
  /* fin ################## */
 
@@ -763,16 +779,32 @@ body{
 
 
  /* esto afecta a la deccion de localizacion  */
+
+ #direccion_del_local{
+    height:200px;
+    width:96%;
+    border-radius:80px;
+    
+ }
+
+
+ #boton_y_texto{
+    display: flex;
+    flex-direction: column;
+ }
+
  #titulo_de_la_carta_de_la_ubicacion{
   margin-left:39%;
  }
 
  #boton_localizacion_inferior{
+   width:86%;
    margin-left:7%;
  }
 
  #direccion_texto{
-    font-size:100%;
+    font-size:29px;
+    margin-left:7%;
  }
 
 
