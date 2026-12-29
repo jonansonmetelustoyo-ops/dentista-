@@ -154,7 +154,7 @@ const _data = ({
                 cre:"cre : jonanson",
                 fetcha:"fecha : 29/12/2026",
                 modificable:"destis_comfig , meta_data",
-                horas_perdidas:"HORAS_PERDIDAS:  ( 24H + 1h ) ",
+                horas_perdidas:"HORAS_PERDIDAS:  ( 25H + 1h ) ",
 
              })
 
